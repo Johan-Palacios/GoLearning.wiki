@@ -1,4 +1,4 @@
-# ENGLISH
+# English 🇺🇸
 Welcome to the GoLearning wiki!
 
 * Usage of GoLearning
@@ -6,7 +6,7 @@ Welcome to the GoLearning wiki!
 * Features usage
 
 
-# ESPAÑOL
+# Español 🇪🇸
 
 Bienvenido a la wiki de GoLearning!
 
