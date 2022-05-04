@@ -1,1 +1,1 @@
-Welcome to the GoLearning wiki!
+Bienvenido a la Wiki de GoLearning!
