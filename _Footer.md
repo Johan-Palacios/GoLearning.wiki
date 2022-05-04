@@ -1,3 +1,1 @@
-
-***
-GoLearning
+Wiki de GoLearning
