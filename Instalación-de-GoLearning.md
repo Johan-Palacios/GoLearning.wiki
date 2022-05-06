@@ -5,7 +5,7 @@
 2. Disponer de 50 MB libres en el dispositivo.
 ## Instalación guiada
 ### Proceso de descarga del APK de GoLearning
-[Ver Video](https://drive.google.com/file/d/1j9Py5qcXnQ1L7CcAhcAPE8VcOHs1V8CE/view?usp=sharing)
+[Ver Video](https://drive.google.com/file/d/1i2WrQPlbtldRhIj16ct7ML0mmv-vKa78/view?usp=sharing)
 
 
 
